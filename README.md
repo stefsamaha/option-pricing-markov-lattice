@@ -7,7 +7,7 @@
 
 ## Overview
 
-This project prices **European and American options** using a **binomial lattice** — a discrete Markov chain model of stock price evolution — and benchmarks results against the Black-Scholes closed-form solution.
+This project prices **European and American options** using a **binomial lattice** - a discrete Markov chain model of stock price evolution - and benchmarks results against the Black-Scholes closed-form solution.
 
 The core insight: at each node, the stock transitions to one of two states (up or down) with **risk-neutral probabilities** derived from no-arbitrage conditions. Working backwards through the lattice yields the fair option price today.
 
